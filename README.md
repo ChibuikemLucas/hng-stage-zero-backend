@@ -4,6 +4,9 @@
 **Email:** chibuikemlucas@gmail.com  
 **Stack:** Node.js / Express
 
+## Live deployment
+`https://hng-stage-zero-backend-production-6335.up.railway.app/me`
+
 ## Summary
 This project implements a single HTTP GET endpoint `GET /me` that returns your profile information together with a dynamic cat fact fetched from `https://catfact.ninja/fact`.
 
